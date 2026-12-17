@@ -49,8 +49,6 @@ The app sends at most the latest 20 chat messages (ten user/assistant exchanges)
    streamlit run app.py
    ```
 
-7. Try: `I'm a BCom student and want a data job`. The advisor should match your goal to relevant catalogue courses and quote their listed fees and next batch dates.
-
 ## What I learned
 _Fill this section in as you build:_
 - How a Streamlit chat app stores conversation state.
