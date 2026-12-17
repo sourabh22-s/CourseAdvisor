@@ -1,4 +1,3 @@
-"""One-shot, non-streaming smoke test for the Azure OpenAI v1 endpoint."""
 from advisor import build_instructions, create_client, get_settings
 
 def main():
