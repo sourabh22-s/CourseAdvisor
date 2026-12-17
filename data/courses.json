@@ -1,0 +1,74 @@
+[
+  {
+    "name": "Python for Data Analysis",
+    "duration": "8 weeks",
+    "mode": "Online live",
+    "fee_inr": 12000,
+    "prerequisites": "Basic computer skills; no programming experience required",
+    "outcome": "Use Python, pandas and notebooks to clean, analyse and visualise business data.",
+    "next_batch": "12 January 2027"
+  },
+  {
+    "name": "SQL and Database Fundamentals",
+    "duration": "6 weeks",
+    "mode": "Online live",
+    "fee_inr": 9000,
+    "prerequisites": "Basic computer skills",
+    "outcome": "Write SQL queries, join tables and prepare data for reporting.",
+    "next_batch": "19 January 2027"
+  },
+  {
+    "name": "Power BI Business Intelligence",
+    "duration": "5 weeks",
+    "mode": "Hybrid",
+    "fee_inr": 11000,
+    "prerequisites": "Basic Excel knowledge recommended",
+    "outcome": "Build interactive dashboards and communicate business insights.",
+    "next_batch": "5 January 2027"
+  },
+  {
+    "name": "Data Analytics Career Track",
+    "duration": "16 weeks",
+    "mode": "Online live",
+    "fee_inr": 32000,
+    "prerequisites": "Comfort with spreadsheets and basic mathematics; beginners welcome",
+    "outcome": "Develop an end-to-end analytics portfolio using Excel, SQL, Python and Power BI.",
+    "next_batch": "26 January 2027"
+  },
+  {
+    "name": "Advanced Excel for Business",
+    "duration": "4 weeks",
+    "mode": "Weekend classroom",
+    "fee_inr": 7000,
+    "prerequisites": "Basic computer skills",
+    "outcome": "Use formulas, pivot tables and data tools to automate common business reports.",
+    "next_batch": "9 January 2027"
+  },
+  {
+    "name": "Machine Learning Foundations",
+    "duration": "10 weeks",
+    "mode": "Online live",
+    "fee_inr": 24000,
+    "prerequisites": "Python basics and introductory statistics",
+    "outcome": "Train and evaluate introductory machine-learning models with Python.",
+    "next_batch": "2 February 2027"
+  },
+  {
+    "name": "Digital Marketing Analytics",
+    "duration": "6 weeks",
+    "mode": "Hybrid",
+    "fee_inr": 13000,
+    "prerequisites": "No formal prerequisites; basic internet skills",
+    "outcome": "Measure campaign performance and interpret web and marketing metrics.",
+    "next_batch": "16 January 2027"
+  },
+  {
+    "name": "Business Analytics with R",
+    "duration": "8 weeks",
+    "mode": "Online live",
+    "fee_inr": 15000,
+    "prerequisites": "Basic statistics helpful; no prior R experience required",
+    "outcome": "Analyse business datasets and create reproducible reports with R.",
+    "next_batch": "23 January 2027"
+  }
+]
